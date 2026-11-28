@@ -28,7 +28,7 @@
 
 📦 REQUIREMENTS
 ╭────────────────────────────────────────────────────────────────────────╮
-  Requirements --> Rank 7 Fishing · Level 85
+  Requirements --> Rank 7 Fishing · Level 50 (To start the questline)
 ╰────────────────────────────────────────────────────────────────────────╯
 
 ✨ ENHANCEMENTS
