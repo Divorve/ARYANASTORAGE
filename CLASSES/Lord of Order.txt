@@ -100,7 +100,7 @@
   --> Suppressed Undead ×50      ·  /join warundead  ·  Kill enemies
   --> Suppressed Horcs ×50       ·  /join warhorc  ·  Kill Horc Warriors
   --> Suppressed Weavers ×50     ·  /join weaverwar  ·  Kill Weaver Queen Hounds (Swordhaven section)
-  --> Strength of Resilience     ·  /join thevoid  ·  Kill Xyfrag (walk through rooms right and back)
+  --> Strength of Resilience     ·  /join extriki  ·  Kill Extriki (Level 65 version)
 
   [ 8 · Axiom ]
   --> Law of Nature              ·  /join elfhame  ·  Kill Guardian Spirit
