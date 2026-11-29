@@ -27,7 +27,7 @@
 
 🔢 COMBOS
 ╭────────────────────────────────────────────────────────────────────────╮
-  Skill 4 --> 💡 Guaranteed crit on next 2 autos — primary way to recover mana
+  Skill 4 --> 💡 Guaranteed crit on next 2 autos
   Skill 2 --> 💡 Stack repeatedly for damage reduction buff
 
   Main Rotation --> ✅ 5 → 3 → 4 → 2 (stack Skill 2) → repeat cycle
