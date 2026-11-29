@@ -95,7 +95,7 @@
                                    Path from first Sage: down → right ×3 → up → right
 
   [ 7 · Ordinance ]
-  --> Acolyte's Braille          ·  /join newfinale  ·  Kill Chaos Healer (Willow Creek section)
+  --> Acolyte's Braille          ·  /join newfinale  ·  Kill Alliance Healer
   --> Suppressed Drows ×50       ·  /join wardwarf  ·  Kill Drow Assassins
   --> Suppressed Undead ×50      ·  /join warundead  ·  Kill enemies
   --> Suppressed Horcs ×50       ·  /join warhorc  ·  Kill Horc Warriors
