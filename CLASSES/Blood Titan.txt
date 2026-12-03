@@ -47,28 +47,33 @@
   PASSIVES
   Crimson Shield    (Rank 4)  --> Damage taken -80%
   Blood Volume      (Rank 4)  --> Endurance +300%, Dodge -50%
-  Titanic Bloodline (Rank 10) --> Skills can't miss or crit
+  Titanic Bloodline (Rank 1)  --> Skills can't miss or crit
                                   Skills 2–5 heal 20% max HP over 1s
-                                  Gilded Crusher applies Life Drinker
-                                  (5% max HP every 2s)
+                                  (max HP before modifiers)
+                    (Rank 10) --> Gilded Crusher applies Life Drinker
+                                  (5% max HP every 2s, before modifiers)
 ╰────────────────────────────────────────────────────────────────────────╯
 
 🔢 COMBOS
 ╭────────────────────────────────────────────────────────────────────────╮
-  💡 Every skill costs HP, but each one also heals 20% max HP back
-     (Titanic Bloodline) — Skill 2 is the cheapest refill on a 4s CD
+  💡 Every skill costs HP, but Skills 2–5 also heal 20% max HP back
+     (Titanic Bloodline). Skill 4 nets +10%, Skill 2 breaks even.
+     Take a second between skills to let your HP recover
+     before paying the next cost
 
-  Skill 2 --> 💡 Your sustain button — near-free heal that also
-              cuts enemy damage by 60%
+  Skill 2 --> 💡 Gives its full bonus right away — no need to spam it.
+              Cuts enemy damage by 60%
 
   Skill 4 --> 💡 Forces the enemy to crit with -300% Crit Damage,
               so their hits heal you instead (2s window)
 
   Skill 5 --> 💡 Burst — but halves Heal Power for 5s,
-              make sure HP is high before using it
+              only use it when you can survive the reduced healing
 
-  Main Rotation --> ✅ Spam 2 until ready → then 5 → 4 → 3 → 2
-                    --> repeat cycle
+  Main Rotation --> ✅ 2 → 3 → 4, pausing a second between each
+                    so your HP can recover → repeat cycle
+                    --> Weave in 5 when you can survive 5s of
+                        reduced healing
 ╰────────────────────────────────────────────────────────────────────────╯
 
 📦 PRE-REQUIREMENTS
