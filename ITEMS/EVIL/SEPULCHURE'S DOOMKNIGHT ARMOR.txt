@@ -186,7 +186,7 @@
   Complete "Pinpoint the Pieces with Necrotic Daggers" quest from Vayle
   --> Rewards ×30 Ominous Auras
   --> Farm Chaos Drows at /join dwarfhold (walk right until you find 3) for speed
-  --> DoomKnight Armour Pieces stack to ×60
+  --> DoomKnight Armour Pieces stack to ×1000
   💡 If you receive a Doom Aura, keep it for the final step (1% drop rate)
 
   Then do the following:
