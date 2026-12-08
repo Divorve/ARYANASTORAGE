@@ -94,20 +94,59 @@
 
 ⚙️ SETTINGS (IMPORTANT)
 ╭────────────────────────────────────────────────────────────────────────╮
-  Enable:
-  ✔ Quest Pinner
-  ✔ Turn-In from Quest Log
-  ✔ Reaccept After Turn-In
+  ⌨️ Keybinds (set your preferred keys):
+  → Hide Players
+  → Hide Monsters
+  → Player HP Bar
+
+  Interface:
+  ✔ Class Active/Auras UI
+     └ ☑ Disable Aura Text
+  ✔ Color Sets
+  ✔ Comic Sans Font
+  ✔ Display FPS
+  ✔ Visual Skill CDs
   ✔ Battle Analyzer
 
-  Performance:
-  ✔ Disable animations
-  ✔ Hide players
+  Chat:
+  ✔ Chat Settings
+     └ ☑ Disable Red Messages
+  ✔ Chat UI
+     └ ☑ Minimal Mode
 
   Combat:
   ✔ Show Monster Type
-  ✔ Lock Monster Position
+  ✔ Freeze/Lock Monster Position
+  ✔ Auto-Untarget Dead Targets
   ✔ Auto-Untarget Self
+  ✔ Disable Damage Strobe
+
+  Quests:
+  ✔ Allow Quest Log Turn-Ins
+  ✔ Reaccept After Turn-In
+  ✔ Quest Pinner
+  ✔ Quest Progress Notification
+  ✔ Disable Quest Tracker
+
+  Drops:
+  ✔ Custom Drops UI
+     └ ☑ Invert Menu
+     └ ☑ Hide Temporary Drop Notification
+  ✔ Hide Ground Items
+     └ ☑ Show Your Ground Item Only
+
+  Performance:
+  ✔ Disable Aura Animation
+     └ ☑ Show Your Aura Animation Only
+  ✔ Disable Monster Animation
+  ✔ Disable Self Animation
+  ✔ Disable Weapon Animation
+  ✔ Disable Skill Animation
+  ✔ Hide Healing Bubble
+  ✔ Hide Players
+  ✔ Max FPS
+  ✔ Smooth Background
+  ✔ Static Player Art
 ╰────────────────────────────────────────────────────────────────────────╯
 
 📘 CLASS PROGRESSION  ·  TIER 1 – START
