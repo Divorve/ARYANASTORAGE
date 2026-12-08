@@ -1,592 +1,256 @@
 ╔════════════════════════════════════════════════════════════════════════╗
 
-                         D A I L I E S    L I S T
+                      D A I L Y    O P E R A T I O N S
 
 ╚════════════════════════════════════════════════════════════════════════╝
 
 💡 NOTES
 ╭────────────────────────────────────────────────────────────────────────╮
-  ★     --> Most important
-  ☆     --> Important
-  Daily --> All daily quests reset at 12:01am EST (server time)
-  Weekly --> Weekly quests reset on Friday
+  24 quests · 5 class grinds
+
+  Map    --> The map the quest is in
+  NPC    --> Who gives the quest
+  Quest  --> The quest name
+  Boss   --> The enemy to defeat
+  Items  --> The items to collect
+  Class  --> The class you are grinding
+  Join   --> The command to get there
 ╰────────────────────────────────────────────────────────────────────────╯
 
 
 ╔════════════════════════════════════════════════════════════════════════╗
 
-                     P E R M A N E N T    F A R M S
+                    B O S S E S    A N D    U L T R A S
 
 ╚════════════════════════════════════════════════════════════════════════╝
 
-🌌 BEYOND
+🎡 WHEEL OF DOOM
 ╭────────────────────────────────────────────────────────────────────────╮
-  Hollowborn DoomKnight + Badge:
-  Gives  --> Same boosts as the original items + 25% extra Gold
-  Note   --> The difficulty is the requirements:
-             NSoD, SDKA, Level 100 and more
-  Guide  --> 📖 Hollowborn DoomKnight
+  Map    --> Doom
+  NPC    --> Swaggy
+  Join   --> /join doom
 ╰────────────────────────────────────────────────────────────────────────╯
 
-💎 EXTRAORDINARY
+🐊 ORIGINUL
 ╭────────────────────────────────────────────────────────────────────────╮
-  ☆ Necrotic Sword of Doom + Badge:
-  Gives  --> 51% extra damage to All
-  Guide  --> 📖 Necrotic Sword of Doom + Dual
-
-  ★ Awescended + Badge:
-  Gives  --> Armour, Cape, Helm: 30% extra Gold + 50% extra CP & Rep
-             Weapon: 40% extra damage to All
-  Note   --> The difficulty is the item and story requirements
-  Guide  --> 📖 Awe-scention
+  Map    --> Originul
+  Bosses --> Flibbitigiblets · Nightbane · Xyfrag
+  Join   --> /join originul
 ╰────────────────────────────────────────────────────────────────────────╯
 
-🔴 VERY DIFFICULT
+🌑 SHADOWFALL VOID AURAS
 ╭────────────────────────────────────────────────────────────────────────╮
-  Empowered Vordred's Armour:
-  Gives  --> 51% extra damage to Humans (requires SDKA)
-  Guide  --> 📖 Empowered Vordred's Armor
-
-  ☆ Enchanted Nulgath Nation House:
-  Gives  --> House with farming quests + portal to /join tercessuinotlim
-  Guide  --> 📖 Enchanted Nulgath Nation House
-
-  ★ Legion Revenant + Badge:
-  Gives  --> Class
-  Guide  --> 📖 Legion Revenant
-
-  ★ Void Highlord + Badge:
-  Gives  --> Class
-  Guide  --> 📖 Void HighLord
-
-  Void Warlock:
-  Gives  --> Cosmetics
-  Guide  --> 📖 Void Warlock
+  Map    --> Shadowfall
+  Bosses --> Flibbitigiblets · Warlord Icewing · Hydra Head 90
+             Chaos Kraken · Ancient Trigoras · Graveclaw
+  Join   --> /join shadowfall
 ╰────────────────────────────────────────────────────────────────────────╯
 
-🟠 DIFFICULT
+⏳ TIMEINN TRIO
 ╭────────────────────────────────────────────────────────────────────────╮
-  ★ ArchFiend DoomLord:
-  Gives  --> 35% damage to All (15% for accessory pieces)
-             + 25% XP, CP, Rep, Gold
-  Guide  --> 📖 ArchFiend DoomLord
-  ⚠️ Not needed if you own Infernal Flame Pyromancer
-     (same boosts, easier farm): 📖 Infernal Flame Pyromancer
+  Ultra Ezrajal:
+  Map    --> Ultra Ezrajal
+  Boss   --> Ultra Ezrajal
+  Join   --> /join ultraezrajal
 
-  ☆ Sepulchure's DoomKnight Armour + Badge:
-  Gives  --> 51% extra damage to Humans
-  Guide  --> 📖 Sepulchure's DoomKnight Armor
+  Ultra Warden:
+  Map    --> Ultra Warden
+  Boss   --> Ultra Warden
+  Join   --> /join ultrawarden
 
-  Classic Hollowborn Paladin Armour + Badge:
-  Gives  --> 25% extra damage to Humans
-  Guide  --> 📖 Classic Hollowborn Paladin
-
-  75% Racial Damage Items (not BLoD / LDBoN):
-  Gives  --> 75% extra damage to one race
-  Guide  --> See Tiers 4–6 in 📖 NEW PLAYERS
-
-  ★ Chaos Avenger + Badge:
-  Gives  --> Class
-  Note   --> The difficulty is the required setup and length
-  Guide  --> 📖 Chaos Avenger
-
-  ★ Dragon of Time + Badge:
-  Gives  --> Class
-  Guide  --> 📖 Dragon Of Time
-
-  ☆ Yami no Ronin:
-  Gives  --> Class
-  Guide  --> 📖 Yami No Ronin
-
-  Original Drakath Armour + Badge:
-  Gives  --> Cosmetic
-  Note   --> The difficulty is the required items: BLoD, BoA
-
-  Void Paladin:
-  Gives  --> Cosmetics
-  Guide  --> 📖 Void Paladin
-
-  Evolved Shadow / Hex / Blood Orb Quests:
-  Gives  --> Cosmetics
-  Guide  --> 📖 Shadow Orb · 📖 Hex Orb · 📖 Blood Orb
+  Ultra Engineer:
+  Map    --> Ultra Engineer
+  Boss   --> Ultra Engineer
+  Join   --> /join ultraengineer
 ╰────────────────────────────────────────────────────────────────────────╯
 
-🟡 HARD
+🦁 TYNDARIUS
 ╭────────────────────────────────────────────────────────────────────────╮
-  ★ Blinding Light of Destiny + Badge:
-  Gives  --> 75% extra damage to Undead
-  Guide  --> 📖 Blinding Light Of Destiny + Dual
-
-  ★ ArchFiend DeathLord:
-  Gives  --> 30% damage to Chaos, Dragons, Elementals, Humans
-             and Undead (not All)
-  Guide  --> 📖 ArchFiend DeathLord
-  ⚠️ Not needed if you own Polly Roger (same boosts, easier farm):
-     📖 Polly Roger
-
-  Arch DoomKnight:
-  Gives  --> 30% damage to Dragons and Humans
-             (25% for accessory pieces)
-  Guide  --> 📖 Arch DoomKnight
-
-  Head of the Legion Beast + Badge:
-  Gives  --> 40% damage to Undead and Humans · 30% to Dragons
-             + 30% XP, CP, Rep, Gold
-  Guide  --> 📖 Head of the Legion Beast
-
-  Armour of Awe:
-  Gives  --> 25% extra CP, XP, Rep and Gold
-  Guide  --> 📖 Armor of Awe
-
-  Legion Castle:
-  Gives  --> House with farming quests
-  Cost   --> 25k LTs + 15 Dailies from Kunoichi in /join akiba
-
-  ★ ArchPaladin (non-member):
-  Gives  --> Class
-  Guide  --> 📖 ArchPaladin
-
-  ★ ArchFiend:
-  Gives  --> Class
-  Guide  --> 📖 ArchFiend
-
-  Void Avenger Scythe:
-  Gives  --> Cosmetic
-  Guide  --> 📖 Void Avenger Scythe
-
-  Yulgath's Inn:
-  Gives  --> House
-  Guide  --> 📖 Yulgath's Inn
-
-  Void Shogun / Void Spartan:
-  Gives  --> Cosmetics
-  Guide  --> 📖 Void Shogun
-╰────────────────────────────────────────────────────────────────────────╯
-
-🟢 MEDIUM
-╭────────────────────────────────────────────────────────────────────────╮
-  ★ (Legion) DragonBlade of Nulgath:
-  Gives  --> 75% extra damage to Dragons
-  Guide  --> 📖 DragonBlade of Nulgath + Dual
-             📖 Legion DragonBlade of Nulgath
-
-  Hollowborn Oblivion Blade:
-  Gives  --> 30% extra damage to All
-  Guide  --> 📖 Hollowborn Oblivion Blade
-
-  Taro's Prismatic Manslayer:
-  Gives  --> 30% extra damage to All
-  Guide  --> 📖 Taros Prismatic Manslayer
-
-  Helm of Awe:
-  Gives  --> 25% extra CP, XP, Rep and Gold
-  Guide  --> 📖 Armor of Awe
-
-  ★ ArchPaladin (member):
-  Gives  --> Class
-  Guide  --> 📖 ArchPaladin
-
-  ★ Chrono Assassin:
-  Gives  --> Class
-
-  ★ Lord of Order:
-  Gives  --> Class
-  Guide  --> 📖 Lord of Order
-
-  LightCaster:
-  Gives  --> Class
-  Guide  --> 📖 Lightcaster
-
-  Juggernaut Item of Nulgath:
-  Gives  --> Cosmetics
-  Guide  --> 📖 Juggernaut Items
-
-  Ultimate Lich King (10k LTs):
-  Gives  --> Cosmetic
-
-  Golden Hanzo Void:
-  Gives  --> Cosmetic
-  Guide  --> 📖 Golden Hanzo Void
-╰────────────────────────────────────────────────────────────────────────╯
-
-🔵 FAIR
-╭────────────────────────────────────────────────────────────────────────╮
-  ☆ Burning Blade of Abezeth:
-  Gives  --> 30% extra damage to All
-  How    --> 5% drop from Aranx in /join celestialarena
-             (complete the quests up to "FINAL FIGHT!")
-
-  ★ Cape of Awe:
-  Gives  --> 25% extra CP, XP, Rep and Gold
-  Guide  --> 📖 Armor of Awe
-
-  ★ Blade of Awe + Badge:
-  Gives  --> Cosmetic
-  Guide  --> 📖 Armor of Awe
-
-  Shadow Legacy of Nulgath:
-  Gives  --> Cosmetic
-  Guide  --> 📖 Shadow Legacy of Nulgath
-
-  ArchFiend Baby Dragon:
-  Gives  --> Cosmetic (Pet)
-  Guide  --> 📖 ArchFiend Baby Dragon
-╰────────────────────────────────────────────────────────────────────────╯
-
-⚪ EASY
-╭────────────────────────────────────────────────────────────────────────╮
-  ☆ Burning Blade:
-  Gives  --> 15% extra damage to All
-  How    --> 1% drop from Diabolical Warlord in /join lostruinswar
+  Map    --> Ultra Tyndarius
+  Boss   --> Ultra Tyndarius
+  Join   --> /join ultratyndarius
 ╰────────────────────────────────────────────────────────────────────────╯
 
 
 ╔════════════════════════════════════════════════════════════════════════╗
 
-                      S E A S O N A L    F A R M S
+                     D A I L Y    E X E R C I S E
 
 ╚════════════════════════════════════════════════════════════════════════╝
 
-🎂 JANUARY – FEBRUARY
+💪 DAILY EXERCISE 1 – 6
 ╭────────────────────────────────────────────────────────────────────────╮
-  ★ Nulgath's Birthday Gift:
-  Cost   --> 1,500 ACs
-  How    --> Buy from the Game Menu during Nulgath's Birthday event
-  💡 Speeds up farming for Nation reagents. Well worth it.
-╰────────────────────────────────────────────────────────────────────────╯
+  Daily Exercise 1:
+  Map    --> Judgement
+  Boss   --> Ultra Aeacus
+  Join   --> /join judgement
 
-🍀 FEBRUARY – MARCH
-╭────────────────────────────────────────────────────────────────────────╮
-  Evolved Leprechaun:
-  Cost   --> 2,000 ACs or farmed
-  Where  --> /join luck
-  Farm   --> 12 Lucky Clovers
-             (Mog O'Rahilly's daily quest · defeat Lucky Harms in /join rainbow)
-             + 20 Rainbow Shards (Rainbow Rats in /join rainbow)
-             + 2,000 Golden Tickets (minigame in /join luck, or William
-             Sneevil's "A-MAZE-ing Race" · Pot O' Golds in /join hedge
-             + defeat Monochrome in /join rainbow)
-  💡 Great GDPS (group DPS) potential
-╰────────────────────────────────────────────────────────────────────────╯
+  Daily Exercise 2:
+  Map    --> Frozen Lair
+  Boss   --> Legion Lich Lord
+  Join   --> /join frozenlair
 
-⚔️ MARCH – APRIL
-╭────────────────────────────────────────────────────────────────────────╮
-  ★ Shogun Paragon Pet:
-  Cost   --> Farmed (2,000 LTs)
-  How    --> Future War Merge shop in /join futurewar
-  💡 The best way to farm Legion Tokens. Highly recommended.
+  Daily Exercise 3:
+  Map    --> Seven Circles War
+  Boss   --> The Beast
+  Join   --> /join sevencircleswar
 
-  ★ Legion DoomKnight:
-  Cost   --> Farmed (2,000 LTs) or 2,000 ACs
-  How    --> Game Menu during Dage's Birthday event
-  💡 Well-rounded class. Get it AFTER the Shogun Paragon Pet.
-  ⚠️ Not recommended for ACs: it's easy to farm with the Shogun pet.
+  Daily Exercise 4:
+  Map    --> Deimos
+  Boss   --> Devastator Deimos
+  Join   --> /join deimos
 
-  Timeless Dark Caster:
-  Cost   --> 2,000 ACs
-  How    --> Game Menu during Dage's Birthday event
-  ⚠️ Most of its damage comes from DoTs, which don't scale with
-     damage boosts.
+  Daily Exercise 5:
+  Map    --> Kathooldepths
+  Boss   --> God of the Depths
+  Join   --> /join kathooldepths
 
-  Immortal Dark Caster:
-  Cost   --> 2,000 ACs
-  How    --> Game Menu during Dage's Birthday event
-  Note   --> Fine for soloing, but not needed if you get Legion DoomKnight
-
-  Legion SwordMaster Assassin:
-  Cost   --> Farmed (5,000 LTs)
-  How    --> Dark Birthday Token merge shop in /join darkbirthday
-  Also   --> 300 Obsidian Rocks from Dage's "Obsidian Mining"
-             (member: "Undead Legion Member Special")
-             Defeat Skeletal Fire Mages 4 levels down in /join temple
-  ⚠️ Only get it with leftover Legion Tokens.
-╰────────────────────────────────────────────────────────────────────────╯
-
-🐰 APRIL
-╭────────────────────────────────────────────────────────────────────────╮
-  Vorpal Bunny:
-  Cost   --> Farmed
-  How    --> "Egg Hunt - Vorpal Bunny" from Cabdury in /join battleon
-             (Easter event)
-  Need   --> All the eggs hidden around /join battleon and
-             /join battleontown + a drop from Grenwog in /join grenwog
-  Note   --> Used to farm Gold with its "Bunny Berzerker Armour - Were Egg"
-             quest (sell the armour reward). Not the most efficient method.
-╰────────────────────────────────────────────────────────────────────────╯
-
-🌙 MAY
-╭────────────────────────────────────────────────────────────────────────╮
-  ★ Dark Lord:
-  Cost   --> Farmed
-  How    --> Complete the storyline quests in /join murdermoon,
-             then merge the class
-  Guide  --> 📖 Dark Lord
-╰────────────────────────────────────────────────────────────────────────╯
-
-🏴‍☠️ SEPTEMBER
-╭────────────────────────────────────────────────────────────────────────╮
-  Heroic / Legendary Naval Commander:
-  Cost   --> 100k Gold (member-only) or 2,000 ACs
-  How    --> Game Menu during the TLAPD event
-  ⚠️ Not worth buying with ACs.
-
-  Pirate:
-  Cost   --> Farmed
-  How    --> Complete Elissa Keelhaul's quests, including "Map Recovery"
-             in /join pirates
-             Get Classic Pirate > fight one enemy > complete Kervaal's
-             "New Pirate Class" in /join blazebeard
-             (defeat Undead Pirate in the same map)
-
-  ☆ Iara Merge Weapons:
-  Cost   --> 5 Iara Insignias each
-  How    --> Buy from the Iara Merge in /join ultraiara
-             Complete the "Ultra Iara" daily to earn Insignias
-             See the Ultra Boss guide for the strategy
-
-  ★ Polly Roger:
-  Cost   --> Farmed (Level 80)
-  How    --> Barnaby's "Sailor of the Celestial Skies" in /join pirates
-  Gives  --> 30% damage to all tagged enemies
-             Stack it with an All-damage weapon
-  Guide  --> 📖 Polly Roger
-  💡 Many of the enemies are very hard. Ask for help in /join yulgar
-     or /join battleon.
-╰────────────────────────────────────────────────────────────────────────╯
-
-🎃 OCTOBER
-╭────────────────────────────────────────────────────────────────────────╮
-  ★ Vampire Lord:
-  Cost   --> 2,000 ACs or farmed
-  How    --> 2k ACs from the Game Menu, OR farm the Blood Moon Token quests
-             from Barnabus in /join mogloween (members: use the member
-             version). You need 300 tokens to merge it.
-  Guide  --> 📖 Vampire Lord
-  💡 Great farming class if you don't already own AF or LR.
-
-  Evolved Pumpkin Lord:
-  Cost   --> 2,000 ACs or farmed
-  How    --> ACs from the Game Menu during Mogloween (not recommended)
-             OR drops from Great Pumpkin King in /join mogloween (October)
-             OR merge 500 Glowing Pumpkinseeds from Apephryx
-             in /join cruxship (all year)
-╰────────────────────────────────────────────────────────────────────────╯
-
-🛍️ NOVEMBER
-╭────────────────────────────────────────────────────────────────────────╮
-  Abyssal Angel's Shadow:
-  Cost   --> 2,000 ACs
-  How    --> Game Menu during the Black Friday event
-  Note   --> Defensive high-tier farming class. Good even if you own VL.
-
-  Dark Ultra OmniKnight:
-  Cost   --> 2,000 ACs
-  How    --> Game Menu during the Black Friday event
-  Note   --> Good soloing class. Not needed if you have other strong soloers.
-
-  Dark BattleMage:
-  Cost   --> 2,000 ACs
-  How    --> Game Menu during the Black Friday event
-  ⚠️ Not worth it: the normal version is free with Rank 10 Swordhaven.
-╰────────────────────────────────────────────────────────────────────────╯
-
-❄️ DECEMBER – JANUARY
-╭────────────────────────────────────────────────────────────────────────╮
-  ☆ Frostval Barbarian:
-  Cost   --> 2,000 ACs or farmed
-  How    --> Robina's "Unleash the Frostvale Barbarian" in /join frostvale
-             OR ACs during the Frostvale event
-  Note   --> Useful for healing and supporting classes with crit
-             and mana buffs
-  Guide  --> 📖 Frostval Barbarian
-  ⚠️ Outclassed as a solo support by LoO and StoneCrusher.
-     It shines in groups, and is essential for the best Exaltia
-     Ultra Boss setup.
-
-  Northlands Monk:
-  Cost   --> Farmed
-  How    --> Defeat FrozenSoul Queen in /join frozensoul during Frostvale
-  ⚠️ Mediocre class: outclassed by other support options.
+  Daily Exercise 6:
+  Map    --> Ultradage
+  Boss   --> Dage the Dark Lord
+  Join   --> /join ultradage
 ╰────────────────────────────────────────────────────────────────────────╯
 
 
 ╔════════════════════════════════════════════════════════════════════════╗
 
-                              D A I L I E S
+               S H R I N E S    A N D    D U N G E O N S
 
 ╚════════════════════════════════════════════════════════════════════════╝
 
-🎓 CLASSES
+⛩️ TEMPLE SHRINE
 ╭────────────────────────────────────────────────────────────────────────╮
-  ★ Chaos Avenger:
-  Time   --> 28 days (member and non-member)
-  How    --> "Chaos Avenger Class" in /join championdrakath
-  Needs  --> 13LoC completion + Level 80+
-  Guide  --> 📖 Chaos Avenger
-
-  ★ Lord of Order:
-  Time   --> 10 days (member and non-member)
-  How    --> Mirror Drakath's quests in /join battleoff,
-             up to "The Final Challenge"
-  Guide  --> 📖 Lord of Order
-
-  ☆ DeathKnight Lord:
-  Time   --> 30 days (member-only)
-  How    --> Merge 30 Shadow Skulls in /join bonecastle
-             Complete Gravelyn's "Slithering Shadows" in /join shadowfall
-             Kill Shadow Serpents in /join bludrut4
-  Note   --> Only important for Ultra Boss use
-
-  ☆ Pyromancer:
-  Time   --> 5 days member / 7 days non-member
-  How    --> Quests in /join volcano > /join xantown > /join xancave
-             84 Shurpu Blaze Tokens from Warlic's quest in /join xancave
-             Defeat the Shurpu Ring Guardian at the bottom of the map
-  Note   --> Used to get Blaze Binder
-             (also needs Rank 10 DoomWood + Embersea)
-  Guide  --> 📖 Pyromancer
-
-  Cryomancer:
-  Time   --> 5 days member / 7 days non-member
-  How    --> Rian's and Syrrus' quests in /join frozentower
-             84 Glacera Ice Tokens from Syrrus' quest in /join frozenruins
-             Defeat Frost Invaders, then merge at Syrrus' shop
-             in /join frozentower
-  Guide  --> 📖 Cryomancer
-
-  ShadowScythe General:
-  Time   --> 17 days member / 50 days non-member
-  How    --> Gravelyn's ShadowScythe daily quests in /join shadowfall
-             Defeat human enemies in /join lightguardwar
-             (reach Gravelyn fast by exiting left from /join shadowvoid)
-             Also defeat Sigrid Sunshield (3% extra Shadow Shields)
-             Merge at Gravelyn's ShadowScythe General Merge shop
-  Guide  --> 📖 ShadowScythe General
-
-  The Collector:
-  Time   --> 30 days member / 90 days non-member
-  How    --> Drakath (Kid)'s quests in /join terrarium
-             (defeat enemies in the same map)
-             Merge 90 Tokens of Collection at the Collector Token
-             Merge shop in /join collection
+  Map    --> Temple Shrine
+  NPC    --> Ai No Miko
+  Join   --> /join templeshrine
 ╰────────────────────────────────────────────────────────────────────────╯
 
-🗡️ ITEMS
+🔮 ASTRAL SHRINE
 ╭────────────────────────────────────────────────────────────────────────╮
-  ★ Exalted Apotheosis:
-  Time   --> 24 days (member and non-member)
-  How    --> 24 Ezrajal Insignias + 24 Warden Insignias
-             + 16 Engineer Insignias, all from /join timeinn
-  Guide  --> 📖 Exalted Apotheosis + Dual
-
-  Mad Weaponsmith:
-  Time   --> 30 days member / 90 days non-member
-  How    --> 90 C-Armour Tokens from Cysero's "Nightmare Fire"
-             (member: also "Naturally Unlucky") in /join deadmoor
-             Defeat Nightmare in the same map
-             (complete the earlier quests to reach it)
-
-  Cysero's SUPER Hammer:
-  Time   --> 30 days member / 90 days non-member
-  How    --> 90 C-Hammer Tokens from Cysero's "Links To The Past"
-             (member: also "Spooky Lint") in /join deadmoor
-             Defeat Geist in the same map
-  Needs  --> Mad Weaponsmith in your inventory
-
-  Bright Knight:
-  Time   --> 50 days (member and non-member)
-  How    --> 50 Seals of Light from Lady Celestia's "Seal of Light"
-             in /join alteonbattle
-             + 50 Seals of Darkness from her quest in /join sepulchurebattle
-             Merge at either map (also costs 1m Gold)
-
-  Golden Inquisitor of Shadowfall:
-  Time   --> Up to 12 days (member and non-member)
-  How    --> Gravelyn's "Inquisitor Inquiry" in /join shadowfall
-             Defeat Inquisitor Guards in /join citadel
-
-  Zorbak, Twilly & Twig Pets:
-  Time   --> 30 days (member and non-member)
-  How    --> 30 Moglin MEALs from Aria's "Moglin Companions" in /join ariapet
-             Defeat Frogzards in /join nexus
+  Map    --> Astral Shrine
+  NPC    --> Empress Ai No Miko
+  Join   --> /join astralshrine
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📦 MISC
+🐙 KATHOOL DEPTHS
 ╭────────────────────────────────────────────────────────────────────────╮
-  ★ Boosts & Wheel of Doom:
-  Time   --> Daily / Weekly
-  How    --> Weekly spin in /join doom for everyone (uses 3 Gears of Doom)
-             Members: an extra free daily spin + a daily boost from
-             Ragnar in /join battleon
-  Guide  --> 📖 WHEEL OF DAMN (DOOM) · 📖 BOOSTS (GUIDE)
+  Map    --> Kathool Depths
+  Bosses --> God of the Depths · Sacrosanct Tendril
+  Join   --> /join kathooldepths
+╰────────────────────────────────────────────────────────────────────────╯
 
-  ★ Insignias:
-  Time   --> Daily / Weekly
-  How    --> From quests that need Ultra Boss defeats
+💀 MOUNT DOOMSKULL
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Mount Doomskull
+  Quest  --> Embrace Your Chaos
+  Join   --> /join mountdoomskull
+╰────────────────────────────────────────────────────────────────────────╯
 
-  ☆ Elders' Blood Potion:
-  Time   --> Daily
-  How    --> Reens' "Experiment 107" in /join arcangrove
-             Defeat 50 Gorillaphants in the same map
-             Also from Tendurrr's "Assisting Crag and Bamboozle"
-             (needs membership + Sparrow's Blood from Reens'
-             "Experiment 231")
-  Note   --> Mainly used for Void Highlord
-  Guide  --> 📖 Elders' Blood
 
-  Treasure Chest Keys:
-  Time   --> Monthly (member-only)
-  How    --> 2 free keys from Valencia in /join battleon
-  Note   --> Sell them for ACs or use them to open chests
+╔════════════════════════════════════════════════════════════════════════╗
 
-  Power Gems:
-  Time   --> Weekly
-  How    --> Valencia in /join battleon
-  Note   --> Used in her Power Gem shop
+                  F A R M I N G    A N D    D R O P S
 
-  ★ "Mine Crafting" & "Hard Core Metals":
-  Time   --> Daily
-  How    --> Artix's "Mine Crafting" + Vayle's "Hard Core Metals"
-             in /join necropolis
-             Defeat Balboa in /join stalagbite
-  Note   --> Used for BLoD, SDKA and NSoD
+╚════════════════════════════════════════════════════════════════════════╝
 
-  ★ "GRUMBLE, GRUMBLE...":
-  Time   --> Daily (Crag & Bamboozle)
-  Gives  --> 30 Diamonds of Nulgath + 5% chance at Blood Gems, free daily
-  Note   --> 30 Diamonds = 2 Uni 13s via "Diamond Exchange"
+⛏️ NECROPOLIS METALS
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Necropolis
+  Quest  --> Mine Crafting
+  Items  --> Axe of the Prospector · Raw Ore
+  Join   --> /join necropolis
+╰────────────────────────────────────────────────────────────────────────╯
 
-  Dage's Scroll Fragment:
-  Time   --> Daily
-  How    --> Loremaster Maya's "Embrace Your Chaos (Daily)"
-             in /join mountdoomskull
-             Defeat enemies in the same map
-  Note   --> Used for Drakath's Armour
+🩸 ELDER BLOOD
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Arcangrove
+  Quest  --> Experiment 107: Elder's Blood Potion
+  Items  --> Slain Gorillaphant
+  Join   --> /join arcangrove
+╰────────────────────────────────────────────────────────────────────────╯
 
-  Crypto Token:
-  Time   --> Daily
-  How    --> Vinara's "Odd's 'n' Ends" in /join curio
-             Defeat a Sneevil in /join boxes
-  Note   --> Trade for Darkness Shards (used for DoomBlades,
-             Frostval Barbarian and some of Cysero's Upgrade Items)
+🛡️ CYSERO ARMOUR
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Deadmoor
+  Quest  --> Cysero's Quests
+  Join   --> /join deadmoor
+╰────────────────────────────────────────────────────────────────────────╯
 
-  Shadow Shroud:
-  Time   --> Daily
-  How    --> Kunoichi's "Shadow Embargo" in /join akiba
-             Defeat Shadow Creepers in /join bludrut2
+🏰 LEGION CASTLE
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Akiba
+  NPC    --> Kunoichi
+  Boss   --> Shadow Creeper
+  Join   --> /join akiba
+╰────────────────────────────────────────────────────────────────────────╯
 
-  1v1 PvP Trophy:
-  Time   --> Daily
-  How    --> Dumoose's "Victory Most Honourable" in /join doomarena
-             Queue for duels in the same map: duel an alt or a friend
-             for 10 easy wins
-  Note   --> Used for the Doomwood Arena shop, Alpha Omega and the
-             Evolved Blood Orb quest
-  Guide  --> 📖 1v1 PvP Trophy
+🐾 ARIA PET
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Aria's Pet Shoppe
+  NPC    --> Aria
+  Boss   --> Frogzard
+  Join   --> /join ariapet
+╰────────────────────────────────────────────────────────────────────────╯
 
-  1v1 Legion PvP Trophy:
-  Time   --> Daily
-  How    --> Same as above, but in /join legionpvp
-             Duel in /join dage1v1
-  Note   --> Used for the shops in /join legionpvp
+
+╔════════════════════════════════════════════════════════════════════════╗
+
+                    B O O S T S    A N D    P V P
+
+╚════════════════════════════════════════════════════════════════════════╝
+
+🎁 FREE DAILY BOOST
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Battleon
+  Join   --> /join battleon
+╰────────────────────────────────────────────────────────────────────────╯
+
+🏟️ CHAMPION OF THE COLISEUM
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Coliseum
+  NPC    --> Keelia
+  Boss   --> The UnDying
+  Join   --> /join coliseum
+╰────────────────────────────────────────────────────────────────────────╯
+
+
+╔════════════════════════════════════════════════════════════════════════╗
+
+                       C L A S S    G R I N D S
+
+╚════════════════════════════════════════════════════════════════════════╝
+
+⚖️ LORD OF ORDER
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Battleoff
+  Class  --> Lord of Order
+  Join   --> /join battleoff
+╰────────────────────────────────────────────────────────────────────────╯
+
+🗝️ COLLECTOR
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Terrarium
+  Class  --> Collector
+  Join   --> /join terrarium
+╰────────────────────────────────────────────────────────────────────────╯
+
+🔥 XANCAVE PYROMANCER
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Xancave
+  Class  --> Pyromancer
+  Join   --> /join xancave
+╰────────────────────────────────────────────────────────────────────────╯
+
+❄️ FROZENRUINS CRYOMANCER
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Frozen Ruins
+  Class  --> Cryomancer
+  Join   --> /join frozenruins
+╰────────────────────────────────────────────────────────────────────────╯
+
+🌘 SHADOWSCYTHE GENERAL
+╭────────────────────────────────────────────────────────────────────────╮
+  Map    --> Shadowfall
+  Class  --> ShadowScythe General
+  Join   --> /join shadowfall
 ╰────────────────────────────────────────────────────────────────────────╯
