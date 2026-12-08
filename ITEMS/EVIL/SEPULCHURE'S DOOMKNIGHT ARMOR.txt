@@ -166,7 +166,7 @@
     Moganth                        --> /join dragonplane (walk up from Earth Elementals
                                        then follow the path)
     Shadow Nukemichi               --> /join akiba (complete Nukemichi's quests if inaccessible)
-    Dark Wyvern                    --> /join dreamnexus (no screen with 2)
+    Dark Wyvern                    --> /join dreamnexus (Room 2 has 2 Wyverns)
   ╰────────────────────────────────────────────────────────────────────╯
 
   [ ─ ]
