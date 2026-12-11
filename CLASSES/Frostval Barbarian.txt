@@ -42,12 +42,18 @@
 
 🔢 SKILL BREAKDOWN & COMBOS
 ╭────────────────────────────────────────────────────────────────────────╮
-  Skill 2 --> 💡 Strong HoT OR 30% damage reduction
-  Skill 3 --> 💡 Reduces enemy haste by 20% (stacks ×4)
-  Skill 4 --> 💡 Reduces mana cost 15% · Crit chance +10% · Crit damage +20%
-              All effects stack ×4
-  Skill 5 --> 💡 Applies Focus for 10s to 3 targets
-
-  Main Rotation --> ✅ 5 → 4 → 2 → 3 → repeat cycle
-                    Prioritise 5 and 4 to keep taunt and party damage buff active
+ Skill 2 --> 💡 Reduces enemy haste by 20% for 10s (stacks ×4)
+ Skill 3 --> 💡 Strong HoT for you and party
+              If Enraged: 30% damage reduction on yourself instead
+ Skill 4 --> 💡 Restores 20 mana to yourself
+              Party buffs: Mana cost -15% · Crit chance +10% · Crit damage +20%
+              Buffs last 10s, stack ×4
+              Crit damage by stack: 20% / 60% / 90% / 120%
+ Skill 5 --> 💡 Deals 250% weapon damage
+              Increases your outgoing damage by 50% for 5s
+              ⚠️ Removes Skill 3's HoT from yourself
+ 
+ 
+  Support Combo --> ✅ Spam 2, 3 and 4 · Don't use 5
+  Farming Combo --> ✅ Spam everything · Stop using 5 when your health is low
 ╰────────────────────────────────────────────────────────────────────────╯
