@@ -117,7 +117,7 @@
   Greenguard Dragon  --> /join greendragon
   Chaos Sphinx       --> /join sandcastle (End of map)
   Rock Roc           --> /join roc
-  Grand Inquisitor   --> /join citadel (End of map)
+  Grand Inquisitor   --> /join citadel (End of map - Braeus' Fast Travel at /shadowfall gets you one room away)
   Protosartorium     --> /join crashsite (Walk right then top-right)
   Harpy              --> /join djinn
 
