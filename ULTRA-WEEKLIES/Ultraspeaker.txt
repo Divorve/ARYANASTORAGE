@@ -31,9 +31,9 @@
 
   Verus DoomKnight (VDK)
   Weapon --> Ravenous
-  Helm   --> LUK · Anima
+  Helm   --> Base Forge
   Cape   --> Vainglory
-  Potions: Unstable Fate Tonic · Potent Battle Elixir · Potent Honour
+  Potions: Fate Tonic · Potent Battle Elixir · Felicitious Philtre
 
   King's Echo (KE)
   Weapon --> Ravenous
