@@ -19,3 +19,23 @@
   King Drago Insignia  --> /join ultradrago
   Darkon Insignia      --> /join ultradarkon
 ╰────────────────────────────────────────────────────────────────────────╯
+
+📊 ENHANCEMENT STATS
+╭────────────────────────────────────────────────────────────────────────╮
+  Location: Cysero's Forge shop --> /join forge
+  Unlocked by completing the "Arcana's Concerto" quest
+
+  Special skill on auto attack:
+    · 50% chance to activate on auto attack (no cooldown).
+    · Deals 50% Hybrid Damage.
+    · Applies a stack of Arcana's Concerto to the target, stacks to 11
+      and lasts 22 seconds:
+        - -2% Physical Resistance
+        - -2% Magical Resistance
+
+  Level │  STR │  INT │  LUK │ Cost
+  ──────┼──────┼──────┼──────┼──────────────
+    100 │   50 │   50 │  100 │ 150,000 Gold
+  (DEX, WIS and END: none)
+╰────────────────────────────────────────────────────────────────────────╯
+

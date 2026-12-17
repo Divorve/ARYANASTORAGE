@@ -26,3 +26,27 @@
 
   The Divine Will            ×1   --> /join celestialpast --> Kill Azalith
 ╰────────────────────────────────────────────────────────────────────────╯
+
+📊 ENHANCEMENT STATS
+╭────────────────────────────────────────────────────────────────────────╮
+  Location: Cysero's Forge shop --> /join forge
+  Unlocked by completing the "Elysium" quest
+
+  Special skill on third skill:
+    · 100% chance to activate on third skill (no cooldown).
+    · Deals 500 - 2250% Magic Damage to up to 2 targets, increasing the
+      lower your mana is.
+    · Cannot crit.
+    · Applies a stack of Elysian to yourself for every target struck,
+      stacks to 3 and lasts 8 seconds:
+        - Gain a small but rapid HoT that increases with stacks of
+          Elysian. Other effects do not stack.
+        - Gain 4 mana per second.
+        - +10% Damage Boost
+
+  Level │  INT │  WIS │  END │  LUK │ Cost
+  ──────┼──────┼──────┼──────┼──────┼──────────────
+    100 │  100 │   40 │   20 │   40 │ 150,000 Gold
+  (STR and DEX: none)
+╰────────────────────────────────────────────────────────────────────────╯
+

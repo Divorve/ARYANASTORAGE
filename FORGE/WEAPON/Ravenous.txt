@@ -128,3 +128,28 @@
   Gluttonous Maw  ×1  --> /join fiendshard --> Shop (unlocked after all quests)
   --> Turn in to Cysero to receive Ravenous
 ╰────────────────────────────────────────────────────────────────────────╯
+
+📊 ENHANCEMENT STATS
+╭────────────────────────────────────────────────────────────────────────╮
+  Location: Cysero's Forge shop --> /join forge
+  Unlocked by completing the "Ravenous" quest
+  This enhancement trait may change in the future.
+
+  Special skill on third skill:
+    · 100% chance to activate on third skill (no cooldown).
+    · Deals 75 - 338% Hybrid Damage, increasing the lower your target's
+      health is.
+    · Applies Ravenous to yourself for 10 seconds:
+        - +10% Damage Boost
+        - +25% Crit Chance
+    · Applies a stack of Consumed to your target, stacks to 30 and lasts
+      10 seconds:
+        - -10% Damage Boost, then -1% per additional stack.
+        - -10% Crit Chance, then -1% per additional stack.
+
+  Level │  STR │  INT │  LUK │ Cost
+  ──────┼──────┼──────┼──────┼──────────────
+    100 │   50 │   50 │  100 │ 150,000 Gold
+  (DEX, WIS and END: none)
+╰────────────────────────────────────────────────────────────────────────╯
+

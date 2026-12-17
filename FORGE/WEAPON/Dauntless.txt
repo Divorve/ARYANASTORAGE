@@ -44,3 +44,28 @@
   Avatar Tyndarius Insignia    ×10  --> /join ultratyndarius
   --> Produces Dauntless
 ╰────────────────────────────────────────────────────────────────────────╯
+
+📊 ENHANCEMENT STATS
+╭────────────────────────────────────────────────────────────────────────╮
+  Location: Cysero's Forge shop --> /join forge
+  Unlocked by completing the "Dauntless" quest
+
+  Special skill on second skill:
+    · 100% chance to activate on the second skill (3 second cooldown).
+    · Deals 190 - 570% Physical Damage, increasing the lower your health
+      is.
+    · Lifesteals based on Attack Power, increasing the lower your health
+      is.
+    · Always hits and crits.
+    · Applies Dauntless to yourself for 12 seconds:
+        - +15% Crit Chance
+        - +25% Haste
+        - -50% Mana Consumption
+    · Applies Decay, Cannot Heal to yourself for 6 seconds.
+
+  Level │  STR │  DEX │  END │ Cost
+  ──────┼──────┼──────┼──────┼──────────────
+    100 │   88 │   26 │   86 │ 150,000 Gold
+  (INT, WIS and LUK: none)
+╰────────────────────────────────────────────────────────────────────────╯
+

@@ -19,3 +19,25 @@
   Gem Power           ×25  --> /join undergroundlabb  --> Kill Ultra Battle Gem
   Power Tonic         ×10  --> /join alchemyacademy   --> Open Fehu shop
 ╰────────────────────────────────────────────────────────────────────────╯
+
+📊 ENHANCEMENT STATS
+╭────────────────────────────────────────────────────────────────────────╮
+  Location: Cysero's Forge shop --> /join forge
+  Unlocked by completing the "Smite" quest
+  Must have the Level 60 enhancement in your inventory to accept the
+  "Smite the Boulder!" quest.
+
+  Special skill on fifth skill:
+    · 100% chance to activate on the fifth skill (15 second cooldown).
+    · Deals 500% Hybrid Damage.
+
+  Level │  STR │  INT │  LUK │ Cost
+  ──────┼──────┼──────┼──────┼──────────────
+    100 │   50 │   50 │  100 │ 150,000 Gold
+     90 │   45 │   45 │   90 │ 120,000 Gold
+     80 │   40 │   40 │   80 │ 90,000 Gold
+     70 │   35 │   35 │   69 │ 70,000 Gold
+     60 │   30 │   30 │   59 │ 50,000 Gold
+  (DEX, WIS and END: none)
+╰────────────────────────────────────────────────────────────────────────╯
+
