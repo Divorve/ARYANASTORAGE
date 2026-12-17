@@ -18,3 +18,20 @@
   Boreal Cavalier Bardiche --> /join icewing     --> Kill Warlord Icewing
   Void Scale               --> /join underlair   --> Kill Archfiend Dragonlord
 ╰────────────────────────────────────────────────────────────────────────╯
+
+📊 ENHANCEMENT STATS
+╭────────────────────────────────────────────────────────────────────────╮
+  Location: Cysero's Forge shop --> /join forge
+  Unlocked by completing the "Penitence" quest
+
+  Special passive trait:
+    +25% Damage Resistance
+    -25% DoT Boost
+
+  Level │ STR │ INT │ LUK │ Cost
+  ──────┼─────┼─────┼─────┼──────────────
+    100 │  30 │  30 │  61 │ 300,000 Gold
+     90 │  27 │  27 │  55 │ 200,000 Gold
+  (DEX, WIS and END: none)
+╰────────────────────────────────────────────────────────────────────────╯
+
