@@ -31,3 +31,22 @@
   1. /join forge and talk to Cysero
   2. Complete "Forge Helmet Enhancement" with all four weapons
 ╰────────────────────────────────────────────────────────────────────────╯
+
+📊 ENHANCEMENT STATS
+╭────────────────────────────────────────────────────────────────────────╮
+  Location: Cysero's Forge shop --> /join forge
+  Unlocked by completing the "Forge Helmet Enhancement" quest
+
+  Level │  STR │  INT │  LUK │ Cost
+  ──────┼──────┼──────┼──────┼──────────────
+    100 │   38 │   38 │   76 │ 60,000 Gold
+     90 │   34 │   34 │   68 │ 48,000 Gold
+     80 │   30 │   30 │   60 │ 36,000 Gold
+     70 │   26 │   26 │   53 │ 28,000 Gold
+     60 │   23 │   23 │   46 │ 20,000 Gold
+     50 │   19 │   19 │   38 │ 16,000 Gold
+     40 │   15 │   15 │   31 │ 12,000 Gold
+     30 │   12 │   12 │   23 │ 8,000 Gold
+  (DEX, WIS and END: none)
+╰────────────────────────────────────────────────────────────────────────╯
+
