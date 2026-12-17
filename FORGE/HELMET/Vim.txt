@@ -16,20 +16,9 @@
   Ethereal Essence  ×250  --> /join towerofdoom (rooms 6-10) --> Kill any mob
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📊 ENHANCEMENT STATS
+✨ ENHANCEMENT TRAIT
 ╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing the "Vim, Ether" quest
-
   Special passive trait:
     -33% Mana Consumption
-
-  Level │  STR │  DEX │  END │  LUK │ Cost
-  ──────┼──────┼──────┼──────┼──────┼──────────────
-    100 │   15 │  198 │ -137 │   76 │ 300,000 Gold
-     90 │   14 │  177 │ -122 │   68 │ 200,000 Gold
-     80 │   12 │  156 │ -108 │   60 │ 100,000 Gold
-     70 │   11 │  137 │  -94 │   53 │ 70,000 Gold
-  (INT and WIS: none)
 ╰────────────────────────────────────────────────────────────────────────╯
 

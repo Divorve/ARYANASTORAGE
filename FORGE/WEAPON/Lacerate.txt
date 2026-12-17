@@ -21,11 +21,8 @@
   Forest Axe            --> /join greenguardwest --> Accept "Warm MILK" Quest from Insomniac Beauty (NPC)
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📊 ENHANCEMENT STATS
+✨ ENHANCEMENT TRAIT
 ╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing the "Lacerate" quest
-
   Special skill on second skill:
     · 100% chance to activate on the second skill (2 second cooldown).
     · Deals 80% Physical Damage.
@@ -34,16 +31,5 @@
         - -10% Dodge
         - -10% Hit Chance
         - -10% Haste
-
-  Level │  STR │  INT │  LUK │ Cost
-  ──────┼──────┼──────┼──────┼──────────────
-    100 │   50 │   50 │  100 │ 150,000 Gold
-     90 │   45 │   45 │   90 │ 120,000 Gold
-     80 │   40 │   40 │   80 │ 90,000 Gold
-     70 │   35 │   35 │   69 │ 70,000 Gold
-     60 │   30 │   30 │   59 │ 50,000 Gold
-     50 │   24 │   24 │   49 │ 30,000 Gold
-     40 │   20 │   20 │   40 │ 20,000 Gold
-  (DEX, WIS and END: none)
 ╰────────────────────────────────────────────────────────────────────────╯
 

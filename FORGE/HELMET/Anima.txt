@@ -16,20 +16,9 @@
   Ethereal Essence  ×650  --> /join towerofdoom (rooms 6-10) --> Kill any mob
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📊 ENHANCEMENT STATS
+✨ ENHANCEMENT TRAIT
 ╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing the "Anima, Clairvoyance" quest
-
   Special passive trait:
     +10% Hit Chance
-
-  Level │  STR │  INT │  DEX │  WIS │  END │ Cost
-  ──────┼──────┼──────┼──────┼──────┼──────┼──────────────
-    100 │  204 │   24 │   36 │   24 │ -136 │ 300,000 Gold
-     90 │  182 │   22 │   33 │   22 │ -122 │ 200,000 Gold
-     80 │  161 │   19 │   29 │   19 │ -108 │ 100,000 Gold
-     70 │  141 │   17 │   25 │   17 │  -94 │ 70,000 Gold
-  (LUK: none)
 ╰────────────────────────────────────────────────────────────────────────╯
 

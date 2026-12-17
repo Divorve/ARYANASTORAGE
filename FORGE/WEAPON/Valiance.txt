@@ -41,11 +41,8 @@
                                  --> /join swordhavenfalls --> Kill Chaos Lord Alteon
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📊 ENHANCEMENT STATS
+✨ ENHANCEMENT TRAIT
 ╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing the "Hero's Valiance" quest
-
   Special skill on auto attack:
     · 100% chance to activate on auto attack (15 second cooldown).
     · Applies Valiance to yourself for 20 seconds:
@@ -55,10 +52,5 @@
         - x1.3 Wisdom
         - x1.3 Endurance
         - x1.15 Luck
-
-  Level │  STR │  INT │  LUK │ Cost
-  ──────┼──────┼──────┼──────┼──────────────
-    100 │   50 │   50 │  100 │ 150,000 Gold
-  (DEX, WIS and END: none)
 ╰────────────────────────────────────────────────────────────────────────╯
 

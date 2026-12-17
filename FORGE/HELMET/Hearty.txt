@@ -20,17 +20,3 @@
   /join gaolcell --> Speak to Undead Cashfear (NPC)
   --> Open shop --> Buy the item
 ╰────────────────────────────────────────────────────────────────────────╯
-
-📊 ENHANCEMENT STATS
-╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing "The Gaol of Eternal Torment and Misery"
-  and having Rank 7 Grimskull Trolling
-
-  Level │  STR │  INT │  DEX │  WIS │  END │  LUK │ Cost
-  ──────┼──────┼──────┼──────┼──────┼──────┼──────┼──────────────
-    100 │  -17 │  -18 │  -18 │  -18 │  241 │  -18 │ 200,000 Gold
-     90 │  -16 │  -16 │  -16 │  -16 │  216 │  -16 │ 150,000 Gold
-     80 │  -14 │  -14 │  -14 │  -14 │  190 │  -14 │ 100,000 Gold
-╰────────────────────────────────────────────────────────────────────────╯
-

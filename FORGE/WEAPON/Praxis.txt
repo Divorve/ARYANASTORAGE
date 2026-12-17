@@ -26,12 +26,8 @@
   Dark Wisp  ×1332  --> /join darkally --> Kill any monster
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📊 ENHANCEMENT STATS
+✨ ENHANCEMENT TRAIT
 ╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing the "Praxis" quest
-  This enhancement trait may change in the future.
-
   Special skill on second skill:
     · 100% chance to activate on the second skill (4 second cooldown).
     · Deals 70% Hybrid Damage, increasing by 10% (of original skill
@@ -42,13 +38,6 @@
         - -5% Dodge
         - Praxis prevents Spinning Dragon from applying.
 
-  Level │  STR │  INT │  LUK │ Cost
-  ──────┼──────┼──────┼──────┼──────────────
-    100 │   50 │   50 │  100 │ 150,000 Gold
-     90 │   45 │   45 │   90 │ 120,000 Gold
-     80 │   40 │   40 │   80 │ 90,000 Gold
-     70 │   35 │   35 │   69 │ 70,000 Gold
-     60 │   30 │   30 │   60 │ 50,000 Gold
-  (DEX, WIS and END: none)
+  (This enhancement trait may change in the future.)
 ╰────────────────────────────────────────────────────────────────────────╯
 

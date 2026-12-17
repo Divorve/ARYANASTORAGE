@@ -36,19 +36,10 @@
   --> Produces Ascended Paladin Sword
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📊 ENHANCEMENT STATS
+✨ ENHANCEMENT TRAIT
 ╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing the "Absolution" quest
-
   Special passive trait:
     +50% Healing Boost
     -20% Physical Boost
-
-  Level │ STR │ INT │ LUK │ Cost
-  ──────┼─────┼─────┼─────┼──────────────
-    100 │  30 │  30 │  61 │ 300,000 Gold
-     90 │  27 │  27 │  55 │ 200,000 Gold
-  (DEX, WIS and END: none)
 ╰────────────────────────────────────────────────────────────────────────╯
 

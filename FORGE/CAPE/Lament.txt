@@ -18,19 +18,10 @@
   Bloodless Heart  --> /join sloth            --> Kill Cured Phlegnn or Mutated Plague
 ╰────────────────────────────────────────────────────────────────────────╯
 
-📊 ENHANCEMENT STATS
+✨ ENHANCEMENT TRAIT
 ╭────────────────────────────────────────────────────────────────────────╮
-  Location: Cysero's Forge shop --> /join forge
-  Unlocked by completing the "Lament" quest
-
   Special passive trait:
     +20% Critical Chance
     -5% Haste
-
-  Level │ STR │ INT │ LUK │ Cost
-  ──────┼─────┼─────┼─────┼──────────────
-    100 │  30 │  30 │  61 │ 300,000 Gold
-     90 │  27 │  27 │  55 │ 200,000 Gold
-  (DEX, WIS and END: none)
 ╰────────────────────────────────────────────────────────────────────────╯
 
