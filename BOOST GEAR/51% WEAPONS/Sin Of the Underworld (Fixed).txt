@@ -46,7 +46,7 @@
     Solidified Soul         ×333    --> /join underworld (Speak to SoulForge --> Merge Legion Tokens)
 
   Yami no Ronin Katana      ×1      --> /join DarkAlly (Accept "The Edge of an Era" quest)
-    Perfect Orochi Scales   ×888    --> /join shogunwar (Kill Heads of Orochi)
+    Perfect Orochi Scales   ×888    --> /join Shadowfortress (Kill Heads of Orochi)
     Shadow Katana Blade     ×1      --> /join Underworld (Merge at SoulForge)
     Oni Skull Charm         ×1      --> /join akiba (Hashi Hime Rep Yokai shop)
     Darkened Essence        ×600    --> /join shadowrealmpast (Kill mobs there)
